@@ -1,0 +1,32 @@
+@font-face {
+  font-family: "BA Display Custom";
+  src: local("RoG2サンセリフStd B"), url("/fonts/ba-display.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* High-Key Sky & Stationery Palette */
+  --bg-sky-top: #f6fafe;
+  --bg-sky-bottom: #dceeff;
+  --surface-glass: rgba(255, 255, 255, 0.82);
+  --surface-solid: #ffffff;
+  --ink-navy: #1e293b;
+  --ink-muted: #64748b;
+  --accent-cyan: #00a8ff;
+  --accent-blue: #128afa;
+  --accent-coral: #ff6b8b;
+  --border-hairline: rgba(148, 163, 184, 0.35);
+
+  /* Signature Geometry */
+  --skew: -14deg;
+  --unskew: 14deg;
+  --chamfer: 20px;
+
+  /* Typography & Motion */
+  --font-display: "BA Display Custom", "Chakra Petch", "Plus Jakarta Sans", "Noto Sans JP", sans-serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans JP", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --ease-snappy: cubic-bezier(0.22, 1, 0.36, 1);
+}

@@ -1,0 +1,182 @@
+@import "./tokens.css";
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--ink-navy);
+  background: linear-gradient(180deg, var(--bg-sky-top) 0%, var(--bg-sky-bottom) 100%);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-display);
+}
+
+/* Fixed Background Grid + Diagonal Watermark */
+.ba-canvas-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background-image:
+    radial-gradient(rgba(18, 138, 250, 0.16) 1px, transparent 1px),
+    linear-gradient(to right, rgba(18, 138, 250, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(18, 138, 250, 0.05) 1px, transparent 1px);
+  background-size: 24px 24px, 96px 96px, 96px 96px;
+}
+
+.ba-watermark {
+  position: fixed;
+  right: -2rem;
+  bottom: 4.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 11vw, 9rem);
+  font-weight: 900;
+  letter-spacing: 0.06em;
+  color: rgba(18, 138, 250, 0.045);
+  transform: skewX(var(--skew));
+  pointer-events: none;
+  user-select: none;
+  z-index: -1;
+}
+
+/* Persistent Top HUD Bar */
+.ba-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem 2rem;
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-hairline);
+}
+
+.ba-badge {
+  display: inline-block;
+  padding: 0.25rem 0.9rem;
+  background: var(--ink-navy);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  transform: skewX(var(--skew));
+}
+
+.ba-badge span {
+  display: inline-block;
+  transform: skewX(var(--unskew));
+}
+
+.ba-telemetry {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+  display: flex;
+  gap: 1.25rem;
+  align-items: center;
+}
+
+/* Main Page Stage */
+.ba-stage {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2.25rem 1.5rem 6.5rem;
+  animation: baSlideIn 200ms var(--ease-snappy) both;
+}
+
+@keyframes baSlideIn {
+  from {
+    opacity: 0;
+    transform: translateX(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Shared Frosted Chamfered Card */
+.ba-panel {
+  background: var(--surface-glass);
+  backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.95);
+  border-left: 4px solid var(--accent-cyan);
+  box-shadow: 0 6px 0 rgba(18, 138, 250, 0.08);
+  clip-path: polygon(
+    0 0,
+    calc(100% - var(--chamfer)) 0,
+    100% var(--chamfer),
+    100% 100%,
+    0 100%
+  );
+  padding: 1.5rem;
+}
+
+/* Skewed Action Button */
+.ba-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.6rem;
+  background: var(--surface-solid);
+  color: var(--ink-navy);
+  border: 1px solid var(--border-hairline);
+  border-left: 4px solid var(--accent-cyan);
+  font-weight: 700;
+  font-size: 0.88rem;
+  letter-spacing: 0.05em;
+  text-decoration: none;
+  cursor: pointer;
+  transform: skewX(var(--skew));
+  box-shadow: 0 3px 0 rgba(30, 41, 59, 0.08);
+  transition: all 160ms var(--ease-snappy);
+}
+
+.ba-btn span {
+  display: inline-block;
+  transform: skewX(var(--unskew));
+}
+
+.ba-btn:hover,
+.ba-btn.active {
+  background: var(--accent-cyan);
+  color: #fff;
+  border-color: var(--accent-cyan);
+  transform: skewX(var(--skew)) translateY(-2px);
+  box-shadow: 0 5px 0 rgba(0, 168, 255, 0.25);
+}
+
+/* Persistent Bottom Slanted Navigation */
+.ba-bottom-nav {
+  position: fixed;
+  bottom: 1.25rem;
+  right: 2rem;
+  z-index: 30;
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.ba-meta-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  color: var(--accent-blue);
+  text-transform: uppercase;
+  margin-bottom: 0.35rem;
+}
+
+@keyframes spinSlow {
+  to {
+    transform: rotate(360deg);
+  }
+}
