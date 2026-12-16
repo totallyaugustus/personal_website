@@ -1,39 +1,31 @@
 export const PROFILE = {
   handle: "SIMON SHEN",
   title: "CS & Math Double Major @ UofT",
-  location: "TORONTO // UTM_NODE",
+  location: "TORONTO",
   status: "ONLINE",
-  bio: "Building low-overhead systems, algorithmic tools, and clean web interfaces."
+  bio: "idk yet",
+  focus: [
+    "C & C++ Systems",
+    "Algorithms & Data Structures",
+    "Assembly & Computer Organization",
+    "React & Vite Web Apps"
+  ]
 };
 
 export const PROJECTS = [
   {
     id: "PRJ-01",
-    category: "WEB",
-    name: "Procedural 2D Grid Map Generator",
-    stack: ["React", "Vite", "Express"],
-    summary: "Full-stack grid generator with real-time saturation, base, expansion, and rigidity controls."
+    category: "DSA",
+    name: "Competitive Programming Repository",
+    stack: ["C++", "Algorithm Design"],
+    summary: "A collection of various algorithms and their typical use cases."
   },
   {
     id: "PRJ-02",
-    category: "SYSTEMS",
-    name: "Columns Arcade Engine (MIPS)",
-    stack: ["MIPS Assembly", "Saturn IDE"],
-    summary: "Arcade puzzle implementation with block gravity, phantom outlines, and audio cues."
-  },
-  {
-    id: "PRJ-03",
-    category: "SYSTEMS",
-    name: "CLI Minesweeper & Flood-Fill",
-    stack: ["C", "Unix"],
-    summary: "File-parsed board engine with recursive flood-fill reveal and win/loss detection."
-  },
-  {
-    id: "PRJ-04",
-    category: "ALGO",
-    name: "Competitive Algorithm Library",
-    stack: ["C++20", "Data Structures"],
-    summary: "Low-overhead templates for segment trees, network flow, SCCs, and number theory."
+    category: "WEB",
+    name: "AYJ Online Judge",
+    stack: ["Compilers", "Networking"],
+    summary: "An online judge similar to Codeforces for the AYJSS community."
   }
 ];
 

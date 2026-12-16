@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { PROJECTS } from "../data/archiveData";
 
-const FILTERS = ["ALL", "WEB", "SYSTEMS", "ALGO"];
+const FILTERS = ["ALL", "DSA", "WEB"];
 
 export default function ProjectsPage() {
   const [filter, setFilter] = useState("ALL");
@@ -11,8 +11,8 @@ export default function ProjectsPage() {
     <section>
       <div style={{ display: "flex", justifyContent: "space-between", alignItems: "flex-end", flexWrap: "wrap", gap: "1rem", marginBottom: "1.75rem" }}>
         <div>
-          <p className="ba-meta-label">// MODULE_02 · DEPLOYED ARTIFACTS</p>
-          <h2 style={{ fontSize: "2rem", fontWeight: 800 }}>PROJECT ROSTER</h2>
+          <p className="ba-meta-label">// MODULE_02</p>
+          <h2 style={{ fontSize: "2rem", fontWeight: 800 }}>PROJECTS</h2>
         </div>
 
         <div style={{ display: "flex", gap: "0.5rem", flexWrap: "wrap" }}>
