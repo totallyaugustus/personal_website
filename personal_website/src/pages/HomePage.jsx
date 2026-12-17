@@ -8,7 +8,7 @@ export default function HomePage() {
   return (
     <section style={{ minHeight: "72vh", display: "grid", alignItems: "center", gridTemplateColumns: "1.2fr 0.8fr", gap: "2rem" }}>
       <div>
-        <p className="ba-meta-label">// inspired by blue archive</p>
+        <p className="ba-meta-label">// inspired by blue archive (including the gradient)</p>
         <h1 style={{ fontSize: "clamp(2.5rem, 5vw, 4rem)", fontWeight: 900, lineHeight: 1.05, letterSpacing: "-0.02em" }}>
           {PROFILE.handle}
         </h1>
@@ -17,11 +17,8 @@ export default function HomePage() {
         </p>
 
         <div style={{ marginTop: "2rem", display: "flex", gap: "1rem", flexWrap: "wrap" }}>
-          <Link to="/about" className="ba-btn active">
+          <Link to="/about" className="ba-btn">
             <span>ABOUT ME</span>
-          </Link>
-          <Link to="/projects" className="ba-btn">
-            <span>SOMETHING IDK</span>
           </Link>
         </div>
       </div>
