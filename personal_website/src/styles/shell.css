@@ -9,7 +9,13 @@
 body {
   font-family: var(--font-sans);
   color: var(--ink-navy);
-  background: linear-gradient(180deg, var(--bg-sky-top) 0%, var(--bg-sky-bottom) 100%);
+  background: linear-gradient(
+    120deg,
+    var(--bg-pink-top-left, #f7e6ee) 0%,
+    #f6f4fa 15%,
+    var(--bg-sky-top) 30%,
+    var(--bg-sky-bottom) 100%
+  );
   min-height: 100vh;
   overflow-x: hidden;
 }
@@ -32,13 +38,13 @@ h1, h2, h3 {
 
 .ba-watermark {
   position: fixed;
-  right: -2rem;
+  right: 0rem;
   bottom: 4.5rem;
   font-family: var(--font-display);
-  font-size: clamp(4.5rem, 11vw, 9rem);
+  font-size: clamp(1.5rem, 3.67vw, 3rem);
   font-weight: 900;
   letter-spacing: 0.06em;
-  color: rgba(18, 138, 250, 0.045);
+  color: rgba(18, 138, 250, 0.1);
   transform: skewX(var(--skew));
   pointer-events: none;
   user-select: none;
@@ -181,7 +187,10 @@ h1, h2, h3 {
   }
 }
 
+<<<<<<< HEAD
 /* Hide native cursor on pointer-fine devices when custom cursor is active */
+=======
+>>>>>>> 58a2b768b4fa183104d91d5edd9a0462ee1f9a91
 @media (pointer: fine) {
   html,
   body,
@@ -190,11 +199,19 @@ h1, h2, h3 {
   [role="button"],
   input,
   textarea,
+<<<<<<< HEAD
   select {
+=======
+  select,
+  label[for],
+  summary,
+  .clickable {
+>>>>>>> 58a2b768b4fa183104d91d5edd9a0462ee1f9a91
     cursor: none;
   }
 }
 
+<<<<<<< HEAD
 .ba-custom-cursor {
   position: fixed;
   top: 0;
@@ -250,5 +267,10 @@ h1, h2, h3 {
   100% {
     opacity: 0;
     transform: rotate(calc(var(--start-angle, 0deg) + (var(--sweep-dir, 1) * 36deg))) scale(1.25);
+=======
+@media (pointer: fine), (hover: hover) {
+  *:not(input):not(textarea):not([contenteditable="true"]) {
+    cursor: none !important;
+>>>>>>> 58a2b768b4fa183104d91d5edd9a0462ee1f9a91
   }
 }

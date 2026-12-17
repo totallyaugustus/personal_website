@@ -4,7 +4,7 @@ import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ProjectsPage from "./pages/ProjectsPage";
 import AwardsPage from "./pages/AwardsPage";
-import TacticalCursor from "./components/TacticalCursor";
+import CustomCursor from './components/CustomCursor';
 
 function TacticalShell({ children }) {
   const { pathname } = useLocation();
@@ -32,8 +32,11 @@ function TacticalShell({ children }) {
   return (
     <>
       <div className="ba-canvas-bg" aria-hidden="true" />
-      <div className="ba-watermark" aria-hidden="true">ARCHIVE // 01</div>
-      <TacticalCursor />
+      <div className="ba-watermark" aria-hidden="true">
+        {"#include <bits/stdc++.h>"}
+        <br />
+        {"#define int long long"}
+      </div>
 
       <header className="ba-topbar">
         <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
@@ -62,6 +65,7 @@ function TacticalShell({ children }) {
 export default function App() {
   return (
     <BrowserRouter>
+      <CustomCursor src="/ba-cursor.png" size={16} />
       <TacticalShell>
         <Routes>
           <Route path="/" element={<HomePage />} />

@@ -1,15 +1,7 @@
 export const PROFILE = {
   handle: "SIMON SHEN",
-  title: "CS & Math Double Major @ UofT",
-  location: "TORONTO",
-  status: "ONLINE",
-  bio: "idk yet",
-  focus: [
-    "C & C++ Systems",
-    "Algorithms & Data Structures",
-    "Assembly & Computer Organization",
-    "React & Vite Web Apps"
-  ]
+  title: "CS & Math @ UofT",
+  bio: "Hello! I am currently a third year student at the University of Toronto, studying a double major in computer science and mathematics. Some of my hobbies include competitive programming, speedcubing, chess, origami, and running."
 };
 
 export const PROJECTS = [
@@ -26,6 +18,13 @@ export const PROJECTS = [
     name: "AYJ Online Judge",
     stack: ["Compilers", "Networking"],
     summary: "An online judge similar to Codeforces for the AYJSS community."
+  },
+  {
+    id: "PRJ-03",
+    category: "WEB",
+    name: "Personal Website",
+    stack: ["Web Dev"],
+    summary: "The site that you are on right now."
   }
 ];
 
