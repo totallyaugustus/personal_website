@@ -186,3 +186,25 @@ h1, h2, h3 {
     transform: rotate(360deg);
   }
 }
+
+@media (pointer: fine) {
+  html,
+  body,
+  a,
+  button,
+  [role="button"],
+  input,
+  textarea,
+  select,
+  label[for],
+  summary,
+  .clickable {
+    cursor: none;
+  }
+}
+
+@media (pointer: fine), (hover: hover) {
+  *:not(input):not(textarea):not([contenteditable="true"]) {
+    cursor: none !important;
+  }
+}
