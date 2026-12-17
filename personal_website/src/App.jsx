@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
-import { BrowserRouter, Routes, Route, NavLink, useLocation } from "react-router-dom";
+import { Routes, Route, NavLink, useLocation } from "react-router-dom";
 import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ProjectsPage from "./pages/ProjectsPage";
 import AwardsPage from "./pages/AwardsPage";
-import CustomCursor from './components/CustomCursor';
+import CustomCursor from "./components/CustomCursor";
 
 function TacticalShell({ children }) {
   const { pathname } = useLocation();
@@ -64,8 +64,8 @@ function TacticalShell({ children }) {
 
 export default function App() {
   return (
-    <BrowserRouter>
-      <CustomCursor src="/ba-cursor.png" size={16} />
+    <>
+      <CustomCursor src={`${import.meta.env.BASE_URL}ba-cursor.png`} size={16} />
       <TacticalShell>
         <Routes>
           <Route path="/" element={<HomePage />} />
@@ -74,6 +74,6 @@ export default function App() {
           <Route path="/awards" element={<AwardsPage />} />
         </Routes>
       </TacticalShell>
-    </BrowserRouter>
+    </>
   );
 }
