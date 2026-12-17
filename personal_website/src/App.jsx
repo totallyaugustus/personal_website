@@ -4,6 +4,7 @@ import HomePage from "./pages/HomePage";
 import AboutPage from "./pages/AboutPage";
 import ProjectsPage from "./pages/ProjectsPage";
 import AwardsPage from "./pages/AwardsPage";
+import TacticalCursor from "./components/TacticalCursor";
 
 function TacticalShell({ children }) {
   const { pathname } = useLocation();
@@ -32,6 +33,7 @@ function TacticalShell({ children }) {
     <>
       <div className="ba-canvas-bg" aria-hidden="true" />
       <div className="ba-watermark" aria-hidden="true">ARCHIVE // 01</div>
+      <TacticalCursor />
 
       <header className="ba-topbar">
         <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
