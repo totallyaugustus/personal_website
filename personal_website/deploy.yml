@@ -13,6 +13,10 @@ concurrency:
   group: pages
   cancel-in-progress: false
 
+defaults:
+  run:
+    working-directory: personal_website
+
 jobs:
   build-and-deploy:
     runs-on: ubuntu-latest
@@ -25,6 +29,7 @@ jobs:
         with:
           node-version: 22
           cache: npm
+          cache-dependency-path: personal_website/package-lock.json
 
       - name: Install dependencies
         run: npm ci
@@ -38,7 +43,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: personal_website/dist
 
       - name: Deploy to GitHub Pages
         uses: actions/deploy-pages@v4
