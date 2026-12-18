@@ -9,7 +9,7 @@ export default function AwardsPage() {
       <div style={{ display: "grid", gap: "1rem" }}>
         {AWARDS.map((item) => (
           <article key={item.id} className="ba-panel">
-            <span className="ba-meta-label">{item.id} // {item.month} · {item.year}</span>
+            <span className="ba-meta-label">// {item.month} {item.year}</span>
             <h3 style={{ fontSize: "1.2rem", fontWeight: 800, marginTop: "0.2rem" }}>{item.title}</h3>
             <p style={{ fontSize: "0.85rem", fontWeight: 700, color: "var(--accent-blue)", marginTop: "0.15rem" }}>
               {item.issuer}

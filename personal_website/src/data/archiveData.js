@@ -60,5 +60,21 @@ export const AWARDS = [
     title: "CODEFORCES CANDIDATE MASTER",
     issuer: "CODEFORCES",
     summary: "Achieved a rating of at least 1900 on Codeforces."
+  },
+  {
+    id: "AWD-05",
+    month: "",
+    year: "CURRENT",
+    title: "SUB-15 3X3 OVERALL",
+    issuer: "PERSONAL",
+    summary: "Currently able to consistently sub-15 on 3x3."
+  },
+  {
+    id: "AWD-06",
+    month: "AUG",
+    year: "2026",
+    title: "2000 RATING CHESS.COM BULLET",
+    issuer: "PERSONAL",
+    summary: "Achieved a rating of at least 2000 for Chess.com bullet."
   }
 ];

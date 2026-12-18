@@ -31,7 +31,7 @@ export default function ProjectsPage() {
       <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(300px, 1fr))", gap: "1.25rem" }}>
         {visible.map((prj) => (
           <article key={prj.id} className="ba-panel">
-            <span className="ba-meta-label">{prj.id} // {prj.category}</span>
+            <span className="ba-meta-label">// {prj.category}</span>
             <h3 style={{ fontSize: "1.2rem", fontWeight: 800, margin: "0.25rem 0 0.6rem" }}>{prj.name}</h3>
             <p style={{ fontSize: "0.92rem", color: "var(--ink-muted)", lineHeight: 1.5 }}>{prj.summary}</p>
             <div style={{ marginTop: "1rem", display: "flex", gap: "0.4rem", flexWrap: "wrap" }}>
